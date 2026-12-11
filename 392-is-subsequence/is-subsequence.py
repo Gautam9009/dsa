@@ -8,7 +8,4 @@ class Solution(object):
                 i+= 1
             j += 1 
         
-        if i == len(s):
-            return True
-        else:
-            return False    
+        return i ==len(s) 
