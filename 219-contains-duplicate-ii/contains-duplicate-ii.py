@@ -8,6 +8,6 @@ class Solution(object):
                 if abs(i-j) <= k:
                     return True
             
-            dic.update({nums[i]:i})
+            dic[nums[i]] = i
         return False
 
