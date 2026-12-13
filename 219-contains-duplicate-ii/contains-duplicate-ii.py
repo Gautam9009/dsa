@@ -4,7 +4,7 @@ class Solution(object):
 
         for i in range(len(nums)):
             if nums[i] in dic:
-                j = dic.get(nums[i])
+                j = dic[nums[i]]
                 if abs(i-j) <= k:
                     return True
             
