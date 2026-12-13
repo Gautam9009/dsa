@@ -6,10 +6,7 @@ class Solution(object):
            b = ord(s[a]) + int(s[i])
            c = chr(b)
            s[i] = c
-        
-        x = ""
-        for i in s:
-            x =x+i
-        return x
+
+        return "".join(s) 
 
             
