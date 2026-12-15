@@ -1,9 +1,12 @@
 class Solution(object):
     def check(self, nums):
-        b = sorted(nums)
-        for i in range(len(nums)):
-            e = nums.pop(0)
-            nums.append(e)
-            if nums == b:
-                return True
-        return False    
+        a = 0
+        for i in range(len(nums)-1):
+            if nums[i] > nums[i+1]:
+                a += 1
+        if nums[-1] > nums[0]:
+            a += 1    
+
+        return a<=1 
+            
+                
