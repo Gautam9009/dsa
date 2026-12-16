@@ -1,3 +1,5 @@
 class Solution(object):
     def reverseString(self, s):
-        s[:] = s[::-1]
+        a = s[::-1]
+        s[:] = a
+        return s
