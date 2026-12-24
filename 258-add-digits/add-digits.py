@@ -6,7 +6,7 @@ class Solution(object):
 
             while a > 0:
                 total += a % 10
-                a //= 10
+                a = a // 10
 
             num = total
 
