@@ -1,7 +1,10 @@
 class Solution(object):
     def findCenter(self, edges):
-        a,b = edges[0]
-        if a in edges[1]:
-            return a
-        else:
-            return b     
+        count = 0
+        for i in edges[0]:
+            for j in range(len(edges)):
+                if i in edges[j]:
+                    count += 1
+            if count > 1:
+                return i
+                 
