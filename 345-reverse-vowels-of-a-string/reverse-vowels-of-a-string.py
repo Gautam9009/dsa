@@ -1,7 +1,6 @@
 class Solution(object):
     def reverseVowels(self, s):
-        upvowels = ['a','e','i','o','u']
-        downvowels = ['A','E','I','O','U']
+        vowels ="aeiouAEIOU"
         s = list(s)
         left = 0
         right = len(s) -1
@@ -9,10 +8,10 @@ class Solution(object):
         while left < right:
             
             
-            while left < right and s[left] not in upvowels and s[left] not in downvowels :
+            while left < right and s[left] not in vowels:
                 left += 1
             
-            while left < right and s[right] not in upvowels and s[right] not in downvowels :
+            while left < right and s[right] not in vowels:
                 right -= 1
             
             s[left],s[right] = s[right],s[left]
